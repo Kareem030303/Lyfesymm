@@ -147,3 +147,8 @@ function pickExtraEv(idx) {
   document.getElementById("event-card").style.display = "none";
   if (idx === 0) window._curExtraEv.fnA(); else window._curExtraEv.fnB();
 }
+if (!document.body.innerHTML.includes("crimeMenu()")) {
+  let b1 = document.createElement("button"); b1.innerText = "🚔 Crime / Jail"; b1.style.background = "#9b2226"; b1.onclick = () => crimeMenu();
+  let b2 = document.createElement("button"); b2.innerText = "🏎️ Luxury & Casino"; b2.style.background = "#b5179e"; b2.onclick = () => luxuryMenu();
+  document.getElementById("actions").append(b1, b2);
+}
