@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>LifeSim</title>
+    <style>
+      body { background: #12161f; color: #f0f4f8; font-family: sans-serif; padding: 25px; max-width: 680px; margin: auto; }
+      h1 { color: #38b000; margin-bottom: 4px; }
+      .sub { color: #8d99ae; margin-top: 0; font-size: 14px; }
+      #stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #1b2230; padding: 12px; border-radius: 8px; margin: 16px 0; text-align: center; }
+      .stat-box { background: #12161f; padding: 8px; border-radius: 6px; border: 1px solid #2b3548; font-size: 13px; font-weight: bold; }
+      #log { background: #0d1017; border: 1px solid #2b3548; border-radius: 8px; height: 260px; overflow-y: auto; padding: 14px; line-height: 1.6; font-size: 14px; }
+      #event-card { background: #1e2638; border: 2px solid #38b000; border-radius: 8px; padding: 16px; margin-top: 14px; display: none; }
+      #actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+      button { background: #2b3548; color: #fff; border: none; padding: 11px 16px; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; }
+      button:hover { background: #3c4a63; }
+      #age-btn { background: #38b000; color: #000; font-size: 16px; padding: 12px 24px; }
+      #age-btn:hover { background: #4cc900; }
+    </style>
+  </head>
+  <body>
+    <h1 id="char-name">LifeSim</h1>
+    <p class="sub" id="char-info">Age 0 • Infant • Unemployed</p>
+
+    <div id="stats">
+      <div class="stat-box" id="st-health">❤️ Health: 90%</div>
+      <div class="stat-box" id="st-happy">😊 Happy: 90%</div>
+      <div class="stat-box" id="st-smarts">🧠 Smarts: 50%</div>
+      <div class="stat-box" id="st-money">💵 Bank: $0</div>
+    </div>
+
+    <div id="log"></div>
+    <div id="event-card"></div>
+
+    <div id="actions">
+      <button id="age-btn" onclick="ageUp()">+ Age Up</button>
+      <button onclick="study()">📚 Study</button>
+      <button onclick="workout()">🏋️ Work Out</button>
+      <button onclick="jobMenu()">💼 Find Job</button>
+      <button onclick="location.reload()">🔄 New Life</button>
+    </div>
+
+    <script src="lifesim.js"></script>
+  </body>
+</html>
